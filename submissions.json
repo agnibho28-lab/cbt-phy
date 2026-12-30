@@ -1,0 +1,984 @@
+{
+  "submissions": [
+    {
+      "id": "submission-1798276486873-52u61",
+      "testId": "test-1797884766114-8s637",
+      "testTitle": "JEE Main 2027 Mock Test - Mathematics",
+      "email": "hs@jkw.ed",
+      "answers": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      "timeTakenSeconds": 41,
+      "submittedAt": "2026-12-26T09:14:46.873Z",
+      "status": "submitted",
+      "resultsPublished": false,
+      "questionsSnapshot": [
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle a&gt;0\\) and \\(\\displaystyle y=y(x)\\) be the solution of the linear differential equation \\(\\displaystyle \\frac{dy}{dx}+\\frac{x}{2a}\\,y=\\int_{0}^{\\infty}e^{-at^{2}}\\cos(xt)\\,dt,\\ y(0)=b\\). Then \\(\\displaystyle y(2a)\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle \\left(b+\\sqrt{\\pi a}\\right)e^{-a}\\)",
+            "\\(\\displaystyle \\left(b+\\frac{\\sqrt{\\pi a}}{2}\\right)e^{-a}\\)",
+            "\\(\\displaystyle \\left(b+\\sqrt{\\pi a}\\right)e^{-a/2}\\)",
+            "\\(\\displaystyle \\left(2b+\\sqrt{\\pi a}\\right)e^{-a}\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 1
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "The largest \\(\\displaystyle n\\in\\mathbb{N}\\) such that \\(\\displaystyle 1080^{n}\\) divides \\(\\displaystyle 60!\\) is:",
+          "options": [
+            "\\(\\displaystyle 9\\)",
+            "\\(\\displaystyle 8\\)",
+            "\\(\\displaystyle 14\\)",
+            "\\(\\displaystyle 18\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 2
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Define a sequence of vectors by \\(\\displaystyle \\vec{u}_1=5\\hat i+5\\hat k\\) and \\(\\displaystyle \\vec{u}_{n+1}=\\frac{1}{2}\\left(\\hat k\\times\\vec{u}_n\\right)+\\frac{1}{2}\\left(\\vec{u}_n\\cdot\\hat k\\right)\\hat k,\\ n\\ge1\\). Let \\(\\displaystyle \\vec{S}=\\sum_{n=1}^{\\infty}\\vec{u}_n\\) and \\(\\displaystyle T=\\sum_{n=1}^{\\infty}\\left|\\vec{u}_n\\right|^{2}\\). Then \\(\\displaystyle 3T-\\left|\\vec{S}\\right|^{2}+\\vec{S}\\cdot\\left(\\hat i+\\hat j+\\hat k\\right)\\) equals:",
+          "options": [
+            "\\(\\displaystyle 96\\)",
+            "\\(\\displaystyle 88\\)",
+            "\\(\\displaystyle 92\\)",
+            "\\(\\displaystyle 100\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 3
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle 243,\\ 27,\\ 3,\\ \\frac{1}{3},\\ \\ldots\\) be a sequence and let \\(\\displaystyle P_n\\) denote the product of the first \\(\\displaystyle n\\) terms. If \\(\\displaystyle 4\\sum_{n=1}^{11}(-1)^{n+1}\\left(P_n\\right)^{1/n}=\\frac{3^{\\alpha}+1}{3^{\\beta}}\\) and \\(\\displaystyle \\gcd(\\alpha,\\beta)=1\\), then \\(\\displaystyle \\alpha+\\beta\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 14\\)",
+            "\\(\\displaystyle 15\\)",
+            "\\(\\displaystyle 16\\)",
+            "\\(\\displaystyle 17\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 4
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Lines \\(\\displaystyle L_1: y=2x\\) and \\(\\displaystyle L_2: y=\\frac{x}{2}\\) intersect at the origin \\(\\displaystyle O\\). Let \\(\\displaystyle P_i=(i,2i),\\ i=1,2,\\ldots,12\\), be points on \\(\\displaystyle L_1\\) and \\(\\displaystyle Q_j=(2j,j),\\ j=1,2,\\ldots,9\\), be points on \\(\\displaystyle L_2\\). The number of triangles with vertices at three of the \\(\\displaystyle 22\\) points \\(\\displaystyle O,P_1,\\ldots,P_{12},Q_1,\\ldots,Q_9\\), whose area (in square units) is an integer, is:",
+          "options": [
+            "\\(\\displaystyle 756\\)",
+            "\\(\\displaystyle 780\\)",
+            "\\(\\displaystyle 804\\)",
+            "\\(\\displaystyle 1134\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 5
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle C_r=\\binom{n}{r}\\), where \\(\\displaystyle n\\) is an even positive integer. Then \\(\\displaystyle \\frac{1}{C_{n/2}}\\sum_{r=0}^{n}(-1)^{r}(r+1)^{3}C_r^{2}\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle (-1)^{n/2}\\,\\frac{4+6n-n^{3}}{4}\\)",
+            "\\(\\displaystyle (-1)^{n/2}\\,\\frac{4+6n+n^{3}}{4}\\)",
+            "\\(\\displaystyle (-1)^{n/2}\\,\\frac{2+3n-n^{3}}{2}\\)",
+            "\\(\\displaystyle (-1)^{n/2}\\,(n+1)\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 6
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A vertical tower \\(\\displaystyle AB\\) of height \\(\\displaystyle 2h\\) stands on horizontal ground, and \\(\\displaystyle C\\) is its midpoint. From a point \\(\\displaystyle P\\) on the ground, the angle of elevation of \\(\\displaystyle C\\) is \\(\\displaystyle 2\\alpha\\), where \\(\\displaystyle 0&lt;\\alpha&lt;\\frac{\\pi}{4}\\). A man walks from \\(\\displaystyle P\\) along the ground, perpendicular to \\(\\displaystyle AP\\), through a distance \\(\\displaystyle d=4\\sqrt{\\frac{6}{5}}\\,h\\) to a point \\(\\displaystyle Q\\), from which the angle of elevation of \\(\\displaystyle B\\) is \\(\\displaystyle \\alpha\\). If \\(\\displaystyle M\\) is the midpoint of \\(\\displaystyle PQ\\) and \\(\\displaystyle \\beta\\) is the angle of elevation of \\(\\displaystyle B\\) from \\(\\displaystyle M\\), then \\(\\displaystyle \\tan\\beta\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle \\frac{1}{\\sqrt{5}}\\)",
+            "\\(\\displaystyle \\sqrt{\\frac{5}{6}}\\)",
+            "\\(\\displaystyle \\sqrt{\\frac{5}{7}}\\)",
+            "\\(\\displaystyle \\sqrt{\\frac{7}{5}}\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 7
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A drone starts at the origin \\(\\displaystyle O\\) of the Argand plane and flies \\(\\displaystyle 1\\) km due east. At each later stage it turns \\(\\displaystyle 60^{\\circ}\\) anticlockwise and flies exactly half the distance of the previous stage, continuing forever. Let \\(\\displaystyle s\\) be the total distance flown and let the drone approach the point \\(\\displaystyle P\\), with \\(\\displaystyle d=|OP|\\) and \\(\\displaystyle \\theta=\\arg(P)\\). Then \\(\\displaystyle s+3d^{2}+\\frac{6\\theta}{\\pi}\\) equals:",
+          "options": [
+            "\\(\\displaystyle 5\\)",
+            "\\(\\displaystyle 6\\)",
+            "\\(\\displaystyle 7\\)",
+            "\\(\\displaystyle 8\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 8
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A circle is the intersection of the sphere \\(\\displaystyle x^{2}+y^{2}+z^{2}-2x-4y-6z-11=0\\) and the plane \\(\\displaystyle x+2y+2z=2\\). If its centre is \\(\\displaystyle (p,q,r)\\) and its radius is \\(\\displaystyle R\\), then \\(\\displaystyle 5R+2p+3q+4r\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 22\\)",
+            "\\(\\displaystyle 24\\)",
+            "\\(\\displaystyle 26\\)",
+            "\\(\\displaystyle 28\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 9
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle \\alpha&gt;\\beta\\) be the roots of \\(\\displaystyle x^{2}-x-1=0\\). Let \\(\\displaystyle \\alpha^{6}\\) and \\(\\displaystyle \\beta^{6}\\) be the roots of the equation \\(\\displaystyle x^{2}-px+q=0\\). Then the value of \\(\\displaystyle p+q+\\alpha^{12}+\\beta^{12}\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 321\\)",
+            "\\(\\displaystyle 331\\)",
+            "\\(\\displaystyle 341\\)",
+            "\\(\\displaystyle 351\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 10
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Two straight corridors of widths \\(\\displaystyle 27\\) dm and \\(\\displaystyle 64\\) dm meet at right angles. A workman wants to carry a thin straight rod horizontally around the corner, keeping it in the plane of the floor. Let \\(\\displaystyle L\\) (in dm) be the length of the longest rod that can be carried around the corner, and let \\(\\displaystyle \\theta\\) be the angle the rod makes with the wall of the \\(\\displaystyle 27\\) dm corridor at the critical position, when it just touches the inner corner. Then \\(\\displaystyle L+40\\tan\\theta\\) equals:",
+          "options": [
+            "\\(\\displaystyle 145\\)",
+            "\\(\\displaystyle 160\\)",
+            "\\(\\displaystyle 150\\)",
+            "\\(\\displaystyle 155\\)"
+          ],
+          "answer": 3,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 11
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "For \\(\\displaystyle 0&lt;x&lt;1\\), it is given that \\(\\displaystyle \\int\\frac{dx}{x^{4}+1}=\\frac{1}{a\\sqrt{2}}\\ln\\left(\\frac{x^{2}+\\sqrt{2}\\,x+1}{x^{2}-\\sqrt{2}\\,x+1}\\right)+\\frac{1}{b\\sqrt{2}}\\tan^{-1}\\left(\\frac{\\sqrt{2}\\,x}{1-x^{2}}\\right)+C\\), where \\(\\displaystyle C\\) is the constant of integration. Here \\(\\displaystyle a,b&gt;0\\) are constants. Then \\(\\displaystyle a^{2}+b^{3}\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 20\\)",
+            "\\(\\displaystyle 24\\)",
+            "\\(\\displaystyle 28\\)",
+            "\\(\\displaystyle 32\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 12
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let for some \\(\\displaystyle \\alpha\\in\\mathbb{R}\\), \\(\\displaystyle f:\\mathbb{R}\\to\\mathbb{R}\\) be a function satisfying \\(\\displaystyle f(x+y)=f(x)+f(y)+\\alpha xy(x+y)+2xy\\) for all \\(\\displaystyle x,y\\in\\mathbb{R}\\). If \\(\\displaystyle f(1)=5\\) and \\(\\displaystyle f(2)=24\\), then the value of \\(\\displaystyle \\sum_{n=1}^{4}\\left(\\alpha+f(n)\\right)\\) is:",
+          "options": [
+            "\\(\\displaystyle 250\\)",
+            "\\(\\displaystyle 274\\)",
+            "\\(\\displaystyle 262\\)",
+            "\\(\\displaystyle 286\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 13
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle A=[a_{ij}]\\) be a \\(\\displaystyle 2\\times2\\) matrix such that each \\(\\displaystyle a_{ij}\\) is chosen independently and uniformly from \\(\\displaystyle \\{-1,0,1\\}\\). Let the random variable \\(\\displaystyle X\\) denote the value of \\(\\displaystyle \\det A\\). Then \\(\\displaystyle \\operatorname{Var}(X)+P(X=0)\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle \\frac{32}{27}\\)",
+            "\\(\\displaystyle \\frac{35}{27}\\)",
+            "\\(\\displaystyle \\frac{37}{27}\\)",
+            "\\(\\displaystyle \\frac{40}{27}\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 14
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Consider the system of linear equations in \\(\\displaystyle x,y,z\\):<br>\\(\\displaystyle x+2y+tz=0,\\)<br>\\(\\displaystyle 2x+3y+t^{2}z=0,\\)<br>\\(\\displaystyle tx+t^{2}y+f(t)z=0,\\)<br>where \\(\\displaystyle f:\\mathbb{R}\\to\\mathbb{R}\\) is a differentiable function. If the system has infinitely many solutions for all \\(\\displaystyle t\\in\\mathbb{R}\\), then:",
+          "options": [
+            "\\(\\displaystyle f\\) is strictly decreasing on \\(\\displaystyle \\mathbb{R}\\).",
+            "\\(\\displaystyle f\\) has exactly two local maxima and one local minimum.",
+            "\\(\\displaystyle f\\) has exactly one critical point.",
+            "\\(\\displaystyle f(t)\\ge0\\) for all \\(\\displaystyle t\\in\\mathbb{R}\\)."
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 15
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "For \\(\\displaystyle n\\ge1\\), define \\(\\displaystyle a_n=\\int_{0}^{1}x^{n-1}\\ln\\left(\\frac{1}{x}\\right)dx\\). Let \\(\\displaystyle \\omega=e^{2\\pi i/3}\\) and \\(\\displaystyle T=\\sum_{n=1}^{\\infty}a_n\\left(1+\\omega^{n}+\\omega^{2n}\\right)\\). If \\(\\displaystyle T=\\frac{\\pi^{2}}{k}\\), then \\(\\displaystyle k\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 9\\)",
+            "\\(\\displaystyle 12\\)",
+            "\\(\\displaystyle 18\\)",
+            "\\(\\displaystyle 36\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 16
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "In triangle \\(\\displaystyle ABC\\), \\(\\displaystyle AB=13\\), \\(\\displaystyle BC=14\\) and \\(\\displaystyle CA=15\\). The bisector of \\(\\displaystyle \\angle A\\) meets the circumcircle of \\(\\displaystyle \\triangle ABC\\) again at \\(\\displaystyle M\\). Then the length \\(\\displaystyle AM\\) is:",
+          "options": [
+            "\\(\\displaystyle \\frac{65}{4}\\)",
+            "\\(\\displaystyle \\sqrt{65}\\)",
+            "\\(\\displaystyle 2\\sqrt{65}\\)",
+            "\\(\\displaystyle 4\\sqrt{15}\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 17
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A parabola has its vertex at the origin and its axis along the \\(\\displaystyle x\\)-axis. Its focus coincides with the focus on the positive \\(\\displaystyle x\\)-axis of the hyperbola \\(\\displaystyle \\frac{x^{2}}{9}-\\frac{y^{2}}{16}=1\\). The parabola and the hyperbola meet at a point \\(\\displaystyle P\\) in the first quadrant. If \\(\\displaystyle F_1\\) and \\(\\displaystyle F_2\\) are the two foci of the hyperbola, then the perimeter of triangle \\(\\displaystyle PF_1F_2\\) is:",
+          "options": [
+            "\\(\\displaystyle 44\\)",
+            "\\(\\displaystyle 50\\)",
+            "\\(\\displaystyle 46\\)",
+            "\\(\\displaystyle 54\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 18
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle S=\\left\\{\\theta\\in[0,2\\pi]:\\ \\frac{\\sin\\theta+\\sin2\\theta+\\sin3\\theta}{\\cos\\theta}=0\\right\\}\\). Then \\(\\displaystyle \\sum_{\\theta\\in S}\\theta\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 5\\pi\\)",
+            "\\(\\displaystyle 7\\pi\\)",
+            "\\(\\displaystyle 3\\pi\\)",
+            "\\(\\displaystyle 4\\pi\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 19
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "If \\(\\displaystyle \\frac{1}{2}\\binom{20}{0}-\\frac{1}{3}\\binom{20}{1}+\\frac{1}{4}\\binom{20}{2}-\\frac{1}{5}\\binom{20}{3}+\\cdots+\\frac{1}{22}\\binom{20}{20}=\\frac{1}{p}\\), then \\(\\displaystyle p\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 420\\)",
+            "\\(\\displaystyle 506\\)",
+            "\\(\\displaystyle 21\\)",
+            "\\(\\displaystyle 462\\)"
+          ],
+          "answer": 3,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 20
+        },
+        {
+          "sectionId": 1,
+          "subsection": "numerical",
+          "type": "numerical",
+          "question": "When server \\(\\displaystyle k\\) \\(\\displaystyle (k=1,2,\\dots,8)\\) runs at a fraction \\(\\displaystyle x_k\\) of its maximum speed, where \\(\\displaystyle 0\\le x_k\\le 1\\), it processes \\(\\displaystyle k^2x_k\\) requests per second and consumes \\(\\displaystyle x_k^3\\) kW of power. If the total power available is \\(\\displaystyle 4.8\\) kW, then the maximum number of requests that the data centre can process per second is ______.",
+          "options": [],
+          "answer": "194",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 21
+        },
+        {
+          "sectionId": 1,
+          "subsection": "numerical",
+          "type": "numerical",
+          "question": "Let \\(\\displaystyle f:[0,1]\\to\\mathbb{R}\\) be continuous and twice differentiable at \\(\\displaystyle x=1\\), with \\(\\displaystyle f(1)=0\\), \\(\\displaystyle f'(1)=0\\) and \\(\\displaystyle f''(1)=4\\). Then \\(\\displaystyle \\lim_{n\\to\\infty} n^6\\int_0^1 \\left(\\frac{1+x^n}{2}\\right)^n f(x)dx\\) is equal to ______.",
+          "options": [],
+          "answer": "32",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 22
+        },
+        {
+          "sectionId": 1,
+          "subsection": "numerical",
+          "type": "numerical",
+          "question": "In a tunnel survey (coordinates in metres), a straight laser guide beam runs along the line where two flat panels, \\(\\displaystyle 2x-y=0\\) and \\(\\displaystyle 2x-z=-1\\), meet. A taut steel cable is stretched between two anchor points \\(\\displaystyle B(4,-1,0)\\) and \\(\\displaystyle C(6,-3,1)\\). A thin wire of the smallest possible length is to be fixed from the beam to the line of the cable (produced beyond \\(\\displaystyle B\\) or \\(\\displaystyle C\\) if necessary). Let its length be \\(\\displaystyle d\\), let it touch the beam at \\(\\displaystyle P(a,b,c)\\) and the cable's line at \\(\\displaystyle Q(\\alpha,\\beta,\\gamma)\\). Then the value of \\(\\displaystyle d^{2}+(a+b+c)+(\\alpha+\\beta+\\gamma)\\) is ______.",
+          "options": [],
+          "answer": "12",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 23
+        },
+        {
+          "sectionId": 1,
+          "subsection": "numerical",
+          "type": "numerical",
+          "question": "Let \\(\\displaystyle r_1,r_2,\\dots,r_{10}\\) be the roots of \\(\\displaystyle \\sum_{k=0}^{10}\\frac{x^k}{k!}=0\\). If \\(\\displaystyle \\sum_{i=1}^{10}\\frac{1}{r_i^{13}}=\\frac{1}{m\\cdot 9!}\\), then \\(\\displaystyle m\\) is equal to ______.",
+          "options": [],
+          "answer": "20",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 24
+        },
+        {
+          "sectionId": 1,
+          "subsection": "numerical",
+          "type": "numerical",
+          "question": "The number of complex numbers \\(z\\) having non-zero imaginary part satisfying \\(z^{2026} = i\\,\\bigl(z^{2025} + 2\\bar{z}^{\\,2025}\\bigr)\\) is ______.",
+          "options": [],
+          "answer": "4051",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 25
+        }
+      ],
+      "sectionsSnapshot": [
+        {
+          "id": 1,
+          "name": "Mathematics",
+          "order": 1,
+          "subsections": [
+            {
+              "id": "single",
+              "label": "Single Correct (SCQ)",
+              "type": "single"
+            },
+            {
+              "id": "numerical",
+              "label": "Integer",
+              "type": "numerical",
+              "instruction": "Enter the integer answer in the answer box.",
+              "marking": "",
+              "typeInstruction": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "submission-1798277900498-m2ovy",
+      "testId": "test-1797884766114-8s637",
+      "testTitle": "JEE Main 2027 Mock Test - Mathematics",
+      "email": "nh@iw.e",
+      "answers": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      "timeTakenSeconds": 16,
+      "submittedAt": "2026-12-26T09:38:20.498Z",
+      "status": "submitted",
+      "resultsPublished": false,
+      "questionsSnapshot": [
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle a&gt;0\\) and \\(\\displaystyle y=y(x)\\) be the solution of the linear differential equation \\(\\displaystyle \\frac{dy}{dx}+\\frac{x}{2a}\\,y=\\int_{0}^{\\infty}e^{-at^{2}}\\cos(xt)\\,dt,\\ y(0)=b\\). Then \\(\\displaystyle y(2a)\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle \\left(b+\\sqrt{\\pi a}\\right)e^{-a}\\)",
+            "\\(\\displaystyle \\left(b+\\frac{\\sqrt{\\pi a}}{2}\\right)e^{-a}\\)",
+            "\\(\\displaystyle \\left(b+\\sqrt{\\pi a}\\right)e^{-a/2}\\)",
+            "\\(\\displaystyle \\left(2b+\\sqrt{\\pi a}\\right)e^{-a}\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 1
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "The largest \\(\\displaystyle n\\in\\mathbb{N}\\) such that \\(\\displaystyle 1080^{n}\\) divides \\(\\displaystyle 60!\\) is:",
+          "options": [
+            "\\(\\displaystyle 9\\)",
+            "\\(\\displaystyle 8\\)",
+            "\\(\\displaystyle 14\\)",
+            "\\(\\displaystyle 18\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 2
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Define a sequence of vectors by \\(\\displaystyle \\vec{u}_1=5\\hat i+5\\hat k\\) and \\(\\displaystyle \\vec{u}_{n+1}=\\frac{1}{2}\\left(\\hat k\\times\\vec{u}_n\\right)+\\frac{1}{2}\\left(\\vec{u}_n\\cdot\\hat k\\right)\\hat k,\\ n\\ge1\\). Let \\(\\displaystyle \\vec{S}=\\sum_{n=1}^{\\infty}\\vec{u}_n\\) and \\(\\displaystyle T=\\sum_{n=1}^{\\infty}\\left|\\vec{u}_n\\right|^{2}\\). Then \\(\\displaystyle 3T-\\left|\\vec{S}\\right|^{2}+\\vec{S}\\cdot\\left(\\hat i+\\hat j+\\hat k\\right)\\) equals:",
+          "options": [
+            "\\(\\displaystyle 96\\)",
+            "\\(\\displaystyle 88\\)",
+            "\\(\\displaystyle 92\\)",
+            "\\(\\displaystyle 100\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 3
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle 243,\\ 27,\\ 3,\\ \\frac{1}{3},\\ \\ldots\\) be a sequence and let \\(\\displaystyle P_n\\) denote the product of the first \\(\\displaystyle n\\) terms. If \\(\\displaystyle 4\\sum_{n=1}^{11}(-1)^{n+1}\\left(P_n\\right)^{1/n}=\\frac{3^{\\alpha}+1}{3^{\\beta}}\\) and \\(\\displaystyle \\gcd(\\alpha,\\beta)=1\\), then \\(\\displaystyle \\alpha+\\beta\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 14\\)",
+            "\\(\\displaystyle 15\\)",
+            "\\(\\displaystyle 16\\)",
+            "\\(\\displaystyle 17\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 4
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Lines \\(\\displaystyle L_1: y=2x\\) and \\(\\displaystyle L_2: y=\\frac{x}{2}\\) intersect at the origin \\(\\displaystyle O\\). Let \\(\\displaystyle P_i=(i,2i),\\ i=1,2,\\ldots,12\\), be points on \\(\\displaystyle L_1\\) and \\(\\displaystyle Q_j=(2j,j),\\ j=1,2,\\ldots,9\\), be points on \\(\\displaystyle L_2\\). The number of triangles with vertices at three of the \\(\\displaystyle 22\\) points \\(\\displaystyle O,P_1,\\ldots,P_{12},Q_1,\\ldots,Q_9\\), whose area (in square units) is an integer, is:",
+          "options": [
+            "\\(\\displaystyle 756\\)",
+            "\\(\\displaystyle 780\\)",
+            "\\(\\displaystyle 804\\)",
+            "\\(\\displaystyle 1134\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 5
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle C_r=\\binom{n}{r}\\), where \\(\\displaystyle n\\) is an even positive integer. Then \\(\\displaystyle \\frac{1}{C_{n/2}}\\sum_{r=0}^{n}(-1)^{r}(r+1)^{3}C_r^{2}\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle (-1)^{n/2}\\,\\frac{4+6n-n^{3}}{4}\\)",
+            "\\(\\displaystyle (-1)^{n/2}\\,\\frac{4+6n+n^{3}}{4}\\)",
+            "\\(\\displaystyle (-1)^{n/2}\\,\\frac{2+3n-n^{3}}{2}\\)",
+            "\\(\\displaystyle (-1)^{n/2}\\,(n+1)\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 6
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A vertical tower \\(\\displaystyle AB\\) of height \\(\\displaystyle 2h\\) stands on horizontal ground, and \\(\\displaystyle C\\) is its midpoint. From a point \\(\\displaystyle P\\) on the ground, the angle of elevation of \\(\\displaystyle C\\) is \\(\\displaystyle 2\\alpha\\), where \\(\\displaystyle 0&lt;\\alpha&lt;\\frac{\\pi}{4}\\). A man walks from \\(\\displaystyle P\\) along the ground, perpendicular to \\(\\displaystyle AP\\), through a distance \\(\\displaystyle d=4\\sqrt{\\frac{6}{5}}\\,h\\) to a point \\(\\displaystyle Q\\), from which the angle of elevation of \\(\\displaystyle B\\) is \\(\\displaystyle \\alpha\\). If \\(\\displaystyle M\\) is the midpoint of \\(\\displaystyle PQ\\) and \\(\\displaystyle \\beta\\) is the angle of elevation of \\(\\displaystyle B\\) from \\(\\displaystyle M\\), then \\(\\displaystyle \\tan\\beta\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle \\frac{1}{\\sqrt{5}}\\)",
+            "\\(\\displaystyle \\sqrt{\\frac{5}{6}}\\)",
+            "\\(\\displaystyle \\sqrt{\\frac{5}{7}}\\)",
+            "\\(\\displaystyle \\sqrt{\\frac{7}{5}}\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 7
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A drone starts at the origin \\(\\displaystyle O\\) of the Argand plane and flies \\(\\displaystyle 1\\) km due east. At each later stage it turns \\(\\displaystyle 60^{\\circ}\\) anticlockwise and flies exactly half the distance of the previous stage, continuing forever. Let \\(\\displaystyle s\\) be the total distance flown and let the drone approach the point \\(\\displaystyle P\\), with \\(\\displaystyle d=|OP|\\) and \\(\\displaystyle \\theta=\\arg(P)\\). Then \\(\\displaystyle s+3d^{2}+\\frac{6\\theta}{\\pi}\\) equals:",
+          "options": [
+            "\\(\\displaystyle 5\\)",
+            "\\(\\displaystyle 6\\)",
+            "\\(\\displaystyle 7\\)",
+            "\\(\\displaystyle 8\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 8
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A circle is the intersection of the sphere \\(\\displaystyle x^{2}+y^{2}+z^{2}-2x-4y-6z-11=0\\) and the plane \\(\\displaystyle x+2y+2z=2\\). If its centre is \\(\\displaystyle (p,q,r)\\) and its radius is \\(\\displaystyle R\\), then \\(\\displaystyle 5R+2p+3q+4r\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 22\\)",
+            "\\(\\displaystyle 24\\)",
+            "\\(\\displaystyle 26\\)",
+            "\\(\\displaystyle 28\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 9
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle \\alpha&gt;\\beta\\) be the roots of \\(\\displaystyle x^{2}-x-1=0\\). Let \\(\\displaystyle \\alpha^{6}\\) and \\(\\displaystyle \\beta^{6}\\) be the roots of the equation \\(\\displaystyle x^{2}-px+q=0\\). Then the value of \\(\\displaystyle p+q+\\alpha^{12}+\\beta^{12}\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 321\\)",
+            "\\(\\displaystyle 331\\)",
+            "\\(\\displaystyle 341\\)",
+            "\\(\\displaystyle 351\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 10
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Two straight corridors of widths \\(\\displaystyle 27\\) dm and \\(\\displaystyle 64\\) dm meet at right angles. A workman wants to carry a thin straight rod horizontally around the corner, keeping it in the plane of the floor. Let \\(\\displaystyle L\\) (in dm) be the length of the longest rod that can be carried around the corner, and let \\(\\displaystyle \\theta\\) be the angle the rod makes with the wall of the \\(\\displaystyle 27\\) dm corridor at the critical position, when it just touches the inner corner. Then \\(\\displaystyle L+40\\tan\\theta\\) equals:",
+          "options": [
+            "\\(\\displaystyle 145\\)",
+            "\\(\\displaystyle 160\\)",
+            "\\(\\displaystyle 150\\)",
+            "\\(\\displaystyle 155\\)"
+          ],
+          "answer": 3,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 11
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "For \\(\\displaystyle 0&lt;x&lt;1\\), it is given that \\(\\displaystyle \\int\\frac{dx}{x^{4}+1}=\\frac{1}{a\\sqrt{2}}\\ln\\left(\\frac{x^{2}+\\sqrt{2}\\,x+1}{x^{2}-\\sqrt{2}\\,x+1}\\right)+\\frac{1}{b\\sqrt{2}}\\tan^{-1}\\left(\\frac{\\sqrt{2}\\,x}{1-x^{2}}\\right)+C\\), where \\(\\displaystyle C\\) is the constant of integration. Here \\(\\displaystyle a,b&gt;0\\) are constants. Then \\(\\displaystyle a^{2}+b^{3}\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 20\\)",
+            "\\(\\displaystyle 24\\)",
+            "\\(\\displaystyle 28\\)",
+            "\\(\\displaystyle 32\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 12
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let for some \\(\\displaystyle \\alpha\\in\\mathbb{R}\\), \\(\\displaystyle f:\\mathbb{R}\\to\\mathbb{R}\\) be a function satisfying \\(\\displaystyle f(x+y)=f(x)+f(y)+\\alpha xy(x+y)+2xy\\) for all \\(\\displaystyle x,y\\in\\mathbb{R}\\). If \\(\\displaystyle f(1)=5\\) and \\(\\displaystyle f(2)=24\\), then the value of \\(\\displaystyle \\sum_{n=1}^{4}\\left(\\alpha+f(n)\\right)\\) is:",
+          "options": [
+            "\\(\\displaystyle 250\\)",
+            "\\(\\displaystyle 274\\)",
+            "\\(\\displaystyle 262\\)",
+            "\\(\\displaystyle 286\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 13
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle A=[a_{ij}]\\) be a \\(\\displaystyle 2\\times2\\) matrix such that each \\(\\displaystyle a_{ij}\\) is chosen independently and uniformly from \\(\\displaystyle \\{-1,0,1\\}\\). Let the random variable \\(\\displaystyle X\\) denote the value of \\(\\displaystyle \\det A\\). Then \\(\\displaystyle \\operatorname{Var}(X)+P(X=0)\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle \\frac{32}{27}\\)",
+            "\\(\\displaystyle \\frac{35}{27}\\)",
+            "\\(\\displaystyle \\frac{37}{27}\\)",
+            "\\(\\displaystyle \\frac{40}{27}\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 14
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Consider the system of linear equations in \\(\\displaystyle x,y,z\\):<br>\\(\\displaystyle x+2y+tz=0,\\)<br>\\(\\displaystyle 2x+3y+t^{2}z=0,\\)<br>\\(\\displaystyle tx+t^{2}y+f(t)z=0,\\)<br>where \\(\\displaystyle f:\\mathbb{R}\\to\\mathbb{R}\\) is a differentiable function. If the system has infinitely many solutions for all \\(\\displaystyle t\\in\\mathbb{R}\\), then:",
+          "options": [
+            "\\(\\displaystyle f\\) is strictly decreasing on \\(\\displaystyle \\mathbb{R}\\).",
+            "\\(\\displaystyle f\\) has exactly two local maxima and one local minimum.",
+            "\\(\\displaystyle f\\) has exactly one critical point.",
+            "\\(\\displaystyle f(t)\\ge0\\) for all \\(\\displaystyle t\\in\\mathbb{R}\\)."
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 15
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "For \\(\\displaystyle n\\ge1\\), define \\(\\displaystyle a_n=\\int_{0}^{1}x^{n-1}\\ln\\left(\\frac{1}{x}\\right)dx\\). Let \\(\\displaystyle \\omega=e^{2\\pi i/3}\\) and \\(\\displaystyle T=\\sum_{n=1}^{\\infty}a_n\\left(1+\\omega^{n}+\\omega^{2n}\\right)\\). If \\(\\displaystyle T=\\frac{\\pi^{2}}{k}\\), then \\(\\displaystyle k\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 9\\)",
+            "\\(\\displaystyle 12\\)",
+            "\\(\\displaystyle 18\\)",
+            "\\(\\displaystyle 36\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 16
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "In triangle \\(\\displaystyle ABC\\), \\(\\displaystyle AB=13\\), \\(\\displaystyle BC=14\\) and \\(\\displaystyle CA=15\\). The bisector of \\(\\displaystyle \\angle A\\) meets the circumcircle of \\(\\displaystyle \\triangle ABC\\) again at \\(\\displaystyle M\\). Then the length \\(\\displaystyle AM\\) is:",
+          "options": [
+            "\\(\\displaystyle \\frac{65}{4}\\)",
+            "\\(\\displaystyle \\sqrt{65}\\)",
+            "\\(\\displaystyle 2\\sqrt{65}\\)",
+            "\\(\\displaystyle 4\\sqrt{15}\\)"
+          ],
+          "answer": 2,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 17
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "A parabola has its vertex at the origin and its axis along the \\(\\displaystyle x\\)-axis. Its focus coincides with the focus on the positive \\(\\displaystyle x\\)-axis of the hyperbola \\(\\displaystyle \\frac{x^{2}}{9}-\\frac{y^{2}}{16}=1\\). The parabola and the hyperbola meet at a point \\(\\displaystyle P\\) in the first quadrant. If \\(\\displaystyle F_1\\) and \\(\\displaystyle F_2\\) are the two foci of the hyperbola, then the perimeter of triangle \\(\\displaystyle PF_1F_2\\) is:",
+          "options": [
+            "\\(\\displaystyle 44\\)",
+            "\\(\\displaystyle 50\\)",
+            "\\(\\displaystyle 46\\)",
+            "\\(\\displaystyle 54\\)"
+          ],
+          "answer": 1,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 18
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "Let \\(\\displaystyle S=\\left\\{\\theta\\in[0,2\\pi]:\\ \\frac{\\sin\\theta+\\sin2\\theta+\\sin3\\theta}{\\cos\\theta}=0\\right\\}\\). Then \\(\\displaystyle \\sum_{\\theta\\in S}\\theta\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 5\\pi\\)",
+            "\\(\\displaystyle 7\\pi\\)",
+            "\\(\\displaystyle 3\\pi\\)",
+            "\\(\\displaystyle 4\\pi\\)"
+          ],
+          "answer": 0,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 19
+        },
+        {
+          "sectionId": 1,
+          "subsection": "single",
+          "type": "single",
+          "question": "If \\(\\displaystyle \\frac{1}{2}\\binom{20}{0}-\\frac{1}{3}\\binom{20}{1}+\\frac{1}{4}\\binom{20}{2}-\\frac{1}{5}\\binom{20}{3}+\\cdots+\\frac{1}{22}\\binom{20}{20}=\\frac{1}{p}\\), then \\(\\displaystyle p\\) is equal to:",
+          "options": [
+            "\\(\\displaystyle 420\\)",
+            "\\(\\displaystyle 506\\)",
+            "\\(\\displaystyle 21\\)",
+            "\\(\\displaystyle 462\\)"
+          ],
+          "answer": 3,
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 20
+        },
+        {
+          "sectionId": 1,
+          "subsection": "integer",
+          "type": "integer",
+          "question": "When server \\(\\displaystyle k\\) \\(\\displaystyle (k=1,2,\\dots,8)\\) runs at a fraction \\(\\displaystyle x_k\\) of its maximum speed, where \\(\\displaystyle 0\\le x_k\\le 1\\), it processes \\(\\displaystyle k^2x_k\\) requests per second and consumes \\(\\displaystyle x_k^3\\) kW of power. If the total power available is \\(\\displaystyle 4.8\\) kW, then the maximum number of requests that the data centre can process per second is ______.",
+          "options": [],
+          "answer": "194",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 21
+        },
+        {
+          "sectionId": 1,
+          "subsection": "integer",
+          "type": "integer",
+          "question": "Let \\(\\displaystyle f:[0,1]\\to\\mathbb{R}\\) be continuous and twice differentiable at \\(\\displaystyle x=1\\), with \\(\\displaystyle f(1)=0\\), \\(\\displaystyle f'(1)=0\\) and \\(\\displaystyle f''(1)=4\\). Then \\(\\displaystyle \\lim_{n\\to\\infty} n^6\\int_0^1 \\left(\\frac{1+x^n}{2}\\right)^n f(x)dx\\) is equal to ______.",
+          "options": [],
+          "answer": "32",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 22
+        },
+        {
+          "sectionId": 1,
+          "subsection": "integer",
+          "type": "integer",
+          "question": "In a tunnel survey (coordinates in metres), a straight laser guide beam runs along the line where two flat panels, \\(\\displaystyle 2x-y=0\\) and \\(\\displaystyle 2x-z=-1\\), meet. A taut steel cable is stretched between two anchor points \\(\\displaystyle B(4,-1,0)\\) and \\(\\displaystyle C(6,-3,1)\\). A thin wire of the smallest possible length is to be fixed from the beam to the line of the cable (produced beyond \\(\\displaystyle B\\) or \\(\\displaystyle C\\) if necessary). Let its length be \\(\\displaystyle d\\), let it touch the beam at \\(\\displaystyle P(a,b,c)\\) and the cable's line at \\(\\displaystyle Q(\\alpha,\\beta,\\gamma)\\). Then the value of \\(\\displaystyle d^{2}+(a+b+c)+(\\alpha+\\beta+\\gamma)\\) is ______.",
+          "options": [],
+          "answer": "12",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 23
+        },
+        {
+          "sectionId": 1,
+          "subsection": "integer",
+          "type": "integer",
+          "question": "Let \\(\\displaystyle r_1,r_2,\\dots,r_{10}\\) be the roots of \\(\\displaystyle \\sum_{k=0}^{10}\\frac{x^k}{k!}=0\\). If \\(\\displaystyle \\sum_{i=1}^{10}\\frac{1}{r_i^{13}}=\\frac{1}{m\\cdot 9!}\\), then \\(\\displaystyle m\\) is equal to ______.",
+          "options": [],
+          "answer": "20",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 24
+        },
+        {
+          "sectionId": 1,
+          "subsection": "integer",
+          "type": "integer",
+          "question": "The number of complex numbers \\(z\\) having non-zero imaginary part satisfying \\(z^{2026} = i\\,\\bigl(z^{2025} + 2\\bar{z}^{\\,2025}\\bigr)\\) is ______.",
+          "options": [],
+          "answer": "4051",
+          "totalMarks": 4,
+          "negativeMarks": 1,
+          "images": [],
+          "tables": [],
+          "id": 25
+        }
+      ],
+      "sectionsSnapshot": [
+        {
+          "id": 1,
+          "name": "Mathematics",
+          "order": 1,
+          "subsections": [
+            {
+              "id": "single",
+              "label": "Single Correct (SCQ)",
+              "type": "single"
+            },
+            {
+              "id": "numerical",
+              "label": "Numerical",
+              "type": "numerical",
+              "instruction": "Enter a numerical answer. Decimals and negative values are allowed.",
+              "marking": "",
+              "typeInstruction": "Enter a numerical answer. Decimals and negative values are allowed."
+            },
+            {
+              "id": "integer",
+              "label": "Integer",
+              "type": "integer",
+              "instruction": "Enter a positive integer only. Use the arrows to change it by 1.",
+              "marking": "",
+              "typeInstruction": "Enter a positive integer only. Use the arrows to change it by 1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

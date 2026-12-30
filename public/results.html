@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results | CBT</title>
+  <link rel="stylesheet" href="style.css?v=question-assets-1">
+  <script>
+    window.MathJax = {tex:{inlineMath:[['\\(','\\)']]}};
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body data-page="results">
+  <div id="loginPage" class="results-page-shell">
+    <button id="loginThemeBtn" onclick="toggleTheme()" title="Toggle Theme">🌙</button>
+    <main id="studentPortal">
+      <header class="portal-header results-header">
+        <div><div id="loginLogo">📊</div><h1 id="loginTitle">Published Results</h1><p id="loginSubtitle">Choose a test and enter the email used for your attempt.</p></div>
+        <form class="results-email-form" onsubmit="event.preventDefault();loadStudentResults();">
+          <label for="resultTestSelect">Test</label>
+          <select id="resultTestSelect" name="testId" required onchange="onResultTestChange()"><option value="">Choose a test…</option></select>
+          <label for="emailInput" id="loginEmailLabel">Email address</label>
+          <input type="email" id="emailInput" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn-primary" type="submit">Find results</button>
+        </form>
+      </header>
+      <div id="browserNotificationPrompt" class="browser-notification-prompt" role="status" aria-live="polite">
+        <div><strong>Browser notifications</strong><span id="browserNotificationStatus">Get alerts when tests, answer keys, and results are published.</span></div>
+        <button id="browserNotificationButton" class="btn-secondary" type="button" onclick="requestBrowserNotifications()">Enable notifications</button>
+      </div>
+      <nav class="portal-tabs" aria-label="Student pages">
+        <a class="portal-tab" href="/">Tests &amp; notifications</a>
+        <span class="portal-tab active" aria-current="page">Results</span>
+      </nav>
+      <section class="portal-page active">
+        <div class="portal-section-head"><div><h2>Your published results</h2><p>Select a test and enter the email used to attempt it. Papers and results appear here after publication.</p></div><button class="btn-secondary" type="button" onclick="loadStudentResults()">↻ Refresh</button></div>
+        <div id="resultPaperActions" class="result-paper-actions" hidden></div>
+        <div id="studentResults" class="portal-card-list"><div class="portal-empty">Enter your email above to find published results.</div></div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js?v=published-image-print-1"></script>
+</body>
+</html>
